@@ -1,7 +1,10 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="" group-title="Canais",TNT
-http://vorlcdn.online:80/live/882967099/373681589/113149.ts
+#EXTINF:-1 tvg-logo="" group-title="Canais",UFC 1
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1620234.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Canais",MAX
-http://vorlcdn.online:80/live/882967099/373681589/922588.ts
+#EXTINF:-1 tvg-logo="" group-title="Canais",UFC 2
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1738972.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Canais",UFC 3
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/1738973.m3u8
